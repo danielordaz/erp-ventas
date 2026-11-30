@@ -253,7 +253,11 @@ components:
   schemas:
     EstadoPedidoVenta:
       type: string
-      description: Ciclo de vida del pedido de venta.
+      description: |
+        Ciclo de vida del pedido de venta. `BORRADOR` es el estado inicial y
+        el único en el que se puede editar. Al confirmar pasa a `CONFIRMADO`;
+        al servir, a `SERVIDO`; al facturar, a `FACTURADO`. `CANCELADO` es
+        final. No es un documento aparte: es un estado del pedido.
       enum:
         - BORRADOR
         - CONFIRMADO
@@ -271,7 +275,10 @@ components:
           type: integer
           format: int64
           minimum: 1
-          description: Identificador del producto en Inventario (I2).
+          description: |
+            Identificador del producto en Inventario (I2). Ventas no guarda
+            una tabla de productos: guarda el ID y una copia histórica de
+            descripción, precio e IVA en la línea del pedido.
           example: 2
         cantidad:
           type: integer
@@ -298,13 +305,18 @@ components:
           type: integer
           format: int64
           minimum: 1
-          description: Cliente validado en CRM (I1).
+          description: |
+            Identificador del cliente en CRM (I1). Ventas no guarda una tabla
+            de clientes: solo guarda este ID y valida el cliente por API.
           example: 1
         comercialId:
           type: integer
           format: int64
           minimum: 1
-          description: Comercial validado en RRHH con rol COMERCIAL (I3).
+          description: |
+            Identificador de un empleado de RRHH que debe tener rol COMERCIAL
+            (I3). No es un usuario autenticado en Ventas: es el comercial
+            asignado al pedido.
           example: 2
         fecha:
           type: string
@@ -410,6 +422,10 @@ components:
           example: 907.44
 
     PedidoResponse:
+      description: |
+        Pedido completo con sus líneas. Solo contiene identificadores de
+        cliente y comercial; los nombres se consultan a CRM y RRHH si la
+        interfaz los necesita.
       allOf:
         - $ref: '#/components/schemas/PedidoResumen'
         - type: object
