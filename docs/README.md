@@ -4,7 +4,7 @@ Documentación pendiente de completar durante la práctica:
 
 - [ ] `analisis.pdf`: estudio de ERP-CRM del mercado y comparativa (RA1).
 - [ ] UML: no requerido por confirmación del profesor (2026-11-30).
-- [ ] `openapi.yaml`: contrato del módulo (se integra en `erp-integracion/contratos/`).
+- [x] `openapi.yaml`: contrato de pedidos creado y validado; pendiente de integrar en `erp-integracion/contratos/`.
 - [ ] `postman.json`: colección exportada.
 - [ ] `manual-instalacion.pdf`: instalación local y con Docker (RA2).
 - [ ] `manual-usuario.pdf`: manual con capturas (RA3).
