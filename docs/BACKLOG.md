@@ -1,8 +1,8 @@
 # Backlog inicial · Ventas · Grupo 3
 
-> Fuente de verdad para crear las issues de GitHub.
+> Backlog de referencia para crear las issues de GitHub.
 >
-> **No crear todas las issues de golpe.** Primero las épicas y las de Sprint 0; las de Sprint 1 se crean en el sprint planning.
+> **No crear todo de golpe.** GitHub solo debe contener el trabajo que está en el sprint actual o que se va a empezar en breve. Este documento guarda las ideas y el resto de historias hasta que toque.
 >
 > GitHub asigna números automáticamente (`#1`, `#2`...). Los códigos `[A0]`, `[A1]`... son solo referencias humanas; para la rama usa el número real de la issue.
 >
@@ -58,11 +58,12 @@ Estas issues se dejan en **Backlog** y las detalla cada responsable:
 
 ## Orden de creación recomendado
 
-1. Crear las 7 épicas.
-2. Crear las 6 issues de Sprint 0.
-3. Añadirlas al GitHub Project y asignar campos.
-4. Dejar Sprint 1 y los placeholders en Backlog.
-5. En el sprint planning, detallar solo lo que se vaya a hacer; la tarjeta pasa a `En curso` cuando se empieza.
+1. No crear las 7 épicas de golpe. Usa este documento como backlog de ideas.
+2. Crea solo la primera historia que vayas a empezar: `[A2] Diagrama de clases de pedidos`.
+3. Añádela al GitHub Project, asígnale `Sprint 0`, `Component` y `Priority`, y muévela a `En curso` cuando empieces.
+4. Crea la siguiente historia cuando vayas a trabajarla o en el sprint planning.
+5. Crea una épica solo cuando tenga al menos 2–3 historias hijas reales; no hace falta crear épicas vacías.
+6. En el sprint planning, detalla solo lo que se vaya a hacer; la tarjeta pasa a `En curso` cuando se empieza.
 
 ## Cuerpo recomendado para una issue
 
