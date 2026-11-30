@@ -5,6 +5,8 @@
 > **No crear todas las issues de golpe.** Primero las épicas y las de Sprint 0; las de Sprint 1 se crean en el sprint planning.
 >
 > GitHub asigna números automáticamente (`#1`, `#2`...). Los códigos `[A0]`, `[A1]`... son solo referencias humanas; para la rama usa el número real de la issue.
+>
+> No se usan story points ni campo `Estimate`: se planifica por prioridad y por tamaño de la historia.
 
 ## Épicas
 
@@ -20,29 +22,29 @@
 
 ## Sprint 0
 
-| Ref. | Título | Componente | Estimate | Prioridad |
-|---|---|---|---|---|
-| A0 | Estructura del repositorio y README | Docs | 1 | Alta |
-| A1 | Esqueleto Spring Boot y configuración | Backend | 2 | Alta |
-| A2 | Diagrama de clases de pedidos | Backend | 3 | Alta |
-| A3 | OpenAPI de pedidos | Docs | 3 | Alta |
-| A4 | Stubs de CRM, Inventario y RRHH | Integraciones | 5 | Alta |
-| A5 | Colección Postman inicial | Docs | 2 | Media |
+| Ref. | Título | Componente | Prioridad |
+|---|---|---|---|
+| A0 | Estructura del repositorio y README | Docs | Alta |
+| A1 | Esqueleto Spring Boot y configuración | Backend | Alta |
+| A2 | Diagrama de clases de pedidos | Backend | Alta |
+| A3 | OpenAPI de pedidos | Docs | Alta |
+| A4 | Stubs de CRM, Inventario y RRHH | Integraciones | Alta |
+| A5 | Colección Postman inicial | Docs | Media |
 
 ## Sprint 1
 
-| Ref. | Título | Componente | Estimate | Prioridad |
-|---|---|---|---|---|
-| A6 | Crear pedido en borrador | Backend | 5 | Alta |
-| A7 | Editar pedido en borrador | Backend | 3 | Alta |
-| A8 | Calcular totales con BigDecimal | Backend | 3 | Alta |
-| A9 | Validar cliente y comercial (I1, I3) | Integraciones | 3 | Alta |
-| A10 | Copiar datos del producto (I2) | Integraciones | 2 | Alta |
-| A11 | Listado de pedidos con filtros | Backend | 2 | Media |
-| A12 | Frontend: listado de pedidos | Frontend | 3 | Media |
-| A13 | Frontend: formulario con líneas dinámicas | Frontend | 5 | Alta |
-| A14 | Tests y Postman de pedidos | Docs | 2 | Media |
-| A15 | 503 controlado si falla un servicio | Integraciones | 3 | Alta |
+| Ref. | Título | Componente | Prioridad |
+|---|---|---|---|
+| A6 | Crear pedido en borrador | Backend | Alta |
+| A7 | Editar pedido en borrador | Backend | Alta |
+| A8 | Calcular totales con BigDecimal | Backend | Alta |
+| A9 | Validar cliente y comercial (I1, I3) | Integraciones | Alta |
+| A10 | Copiar datos del producto (I2) | Integraciones | Alta |
+| A11 | Listado de pedidos con filtros | Backend | Media |
+| A12 | Frontend: listado de pedidos | Frontend | Media |
+| A13 | Frontend: formulario con líneas dinámicas | Frontend | Alta |
+| A14 | Tests y Postman de pedidos | Docs | Media |
+| A15 | 503 controlado si falla un servicio | Integraciones | Alta |
 
 ## Placeholders de B, C y D
 
