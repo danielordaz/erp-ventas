@@ -1,0 +1,81 @@
+# Backlog inicial · Ventas · Grupo 3
+
+> Fuente de verdad para crear las issues de GitHub.
+>
+> **No crear todas las issues de golpe.** Primero las épicas y las de Sprint 0; las de Sprint 1 se crean en el sprint planning.
+>
+> GitHub asigna números automáticamente (`#1`, `#2`...). Los códigos `[A0]`, `[A1]`... son solo referencias humanas; para la rama usa el número real de la issue.
+
+## Épicas
+
+| Ref. | Título | Etiqueta | Contenido |
+|---|---|---|---|
+| E-A1 | Pedidos de venta | `epic` | Alta, edición, listado, detalle y totales |
+| E-A2 | Validaciones e integraciones | `epic` | I1 CRM, I2 Inventario, I3 RRHH y errores |
+| E-A3 | Frontend de pedidos | `epic` | Listado, formulario, líneas dinámicas y totales |
+| E-A4 | Calidad y documentación | `epic` | Tests, Postman, README y demo |
+| E-B | Estados y servicio del pedido | `epic` | Máquina de estados, I2 y 409 de stock |
+| E-C | Facturación y cobros | `epic` | Facturas, cobros, numeración y anulación |
+| E-D | BI, CORS y Docker | `epic` | Estadísticas, CSV, dashboard y despliegue |
+
+## Sprint 0
+
+| Ref. | Título | Componente | Estimate | Prioridad |
+|---|---|---|---|---|
+| A0 | Estructura del repositorio y README | Docs | 1 | Alta |
+| A1 | Esqueleto Spring Boot y configuración | Backend | 2 | Alta |
+| A2 | Diagrama de clases de pedidos | Backend | 3 | Alta |
+| A3 | OpenAPI de pedidos | Docs | 3 | Alta |
+| A4 | Stubs de CRM, Inventario y RRHH | Integraciones | 5 | Alta |
+| A5 | Colección Postman inicial | Docs | 2 | Media |
+
+## Sprint 1
+
+| Ref. | Título | Componente | Estimate | Prioridad |
+|---|---|---|---|---|
+| A6 | Crear pedido en borrador | Backend | 5 | Alta |
+| A7 | Editar pedido en borrador | Backend | 3 | Alta |
+| A8 | Calcular totales con BigDecimal | Backend | 3 | Alta |
+| A9 | Validar cliente y comercial (I1, I3) | Integraciones | 3 | Alta |
+| A10 | Copiar datos del producto (I2) | Integraciones | 2 | Alta |
+| A11 | Listado de pedidos con filtros | Backend | 2 | Media |
+| A12 | Frontend: listado de pedidos | Frontend | 3 | Media |
+| A13 | Frontend: formulario con líneas dinámicas | Frontend | 5 | Alta |
+| A14 | Tests y Postman de pedidos | Docs | 2 | Media |
+| A15 | 503 controlado si falla un servicio | Integraciones | 3 | Alta |
+
+## Placeholders de B, C y D
+
+Estas issues se dejan en **Backlog** y las detalla cada responsable:
+
+| Ref. | Título | Etiqueta | Nota |
+|---|---|---|---|
+| B0 | Estados, servicio e integración con Inventario | `backend` | Pendiente de detallar por B |
+| C0 | Facturación, cobros y numeración | `backend` | Pendiente de detallar por C |
+| D0 | Estadísticas, CORS, Docker y dashboard | `backend` | Pendiente de detallar por D |
+
+## Orden de creación recomendado
+
+1. Crear las 7 épicas.
+2. Crear las 6 issues de Sprint 0.
+3. Añadirlas al GitHub Project y asignar campos.
+4. Dejar Sprint 1 y los placeholders en Backlog.
+5. En el sprint planning, detallar y mover a Listo solo lo que se vaya a hacer.
+
+## Cuerpo recomendado para una issue
+
+```markdown
+## Historia
+
+Como comercial quiero crear un pedido en borrador para preparar una venta.
+
+## Criterios de aceptación
+
+- [ ] El pedido se crea en estado BORRADOR.
+- [ ] Se valida que el cliente existe y está ACTIVO (I1).
+- [ ] Se valida que el comercial existe y tiene rol COMERCIAL (I3).
+- [ ] Se copian descripción, precio e IVA desde Inventario (I2).
+- [ ] Los totales se calculan con BigDecimal y HALF_UP.
+- [ ] Cliente inexistente → 404; inactivo → 409; RRHH caído → 503.
+- [ ] Tests y Postman actualizados.
+```
