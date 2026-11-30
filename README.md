@@ -2,7 +2,7 @@
 
 Repositorio del módulo **Ventas y facturación** del ERP «Meseta», desarrollado por el Grupo 3.
 
-- **Backend:** `ventas-service` · Spring Boot 3.5.16 · Java 21 · Maven · MySQL 8.4
+- **Backend:** `ventas-service` · Spring Boot 4.2.0 · Java 21 · Maven · MySQL 8.4
 - **Frontend:** `ventas-web` · HTML5 · CSS3 · JavaScript ES · `fetch`
 - **API:** puerto `8083`
 - **Frontend:** puerto `8093`
