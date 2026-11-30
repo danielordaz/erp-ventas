@@ -60,7 +60,7 @@ Estas issues se dejan en **Backlog** y las detalla cada responsable:
 2. Crear las 6 issues de Sprint 0.
 3. Añadirlas al GitHub Project y asignar campos.
 4. Dejar Sprint 1 y los placeholders en Backlog.
-5. En el sprint planning, detallar y mover a Listo solo lo que se vaya a hacer.
+5. En el sprint planning, detallar solo lo que se vaya a hacer; la tarjeta pasa a `En curso` cuando se empieza.
 
 ## Cuerpo recomendado para una issue
 
