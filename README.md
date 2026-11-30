@@ -56,12 +56,34 @@ Para arrancar con stubs de integración:
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=stub
 ```
 
-## Docker
+## Base de datos de desarrollo
 
-> Se completará en el Sprint 2.
+Para la primera prueba solo se necesita MySQL. Se levanta con:
 
 ```bash
 cp .env.example .env
+docker compose -f docker-compose.dev.yml up -d
+```
+
+Queda escuchando en `localhost:3307` para no chocar con un MySQL local en el puerto 3306. La configuración por defecto del backend ya apunta a ese puerto, así que basta con:
+
+```bash
+cd ventas-service
+./mvnw spring-boot:run
+```
+
+En PowerShell:
+
+```powershell
+cd ventas-service
+.\mvnw.cmd spring-boot:run
+```
+
+## Docker del módulo completo
+
+> Se completará en el Sprint 2, cuando existan el Dockerfile del backend, el del frontend y `ventas-web`.
+
+```bash
 docker compose up -d
 ```
 

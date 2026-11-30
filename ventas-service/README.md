@@ -16,19 +16,22 @@ Backend Spring Boot del módulo de Ventas.
 
 ## Base de datos local
 
-Opción rápida con Docker:
+Desde la raíz del repositorio, levanta solo MySQL con:
 
 ```bash
-docker run --name ventas-mysql \
-  -e MYSQL_DATABASE=ventas \
-  -e MYSQL_USER=erp \
-  -e MYSQL_PASSWORD=erp \
-  -e MYSQL_ROOT_PASSWORD=root \
-  -p 3306:3306 \
-  -d mysql:8.4
+cp .env.example .env
+docker compose -f docker-compose.dev.yml up -d
 ```
 
-La configuración por defecto de `application.properties` apunta a `localhost:3306/ventas` con usuario `erp` y contraseña `erp`. En Docker se sobrescribe con variables de entorno.
+El contenedor escucha en `localhost:3307` para no chocar con un MySQL local en el 3306.
+
+La configuración por defecto de `application.properties` ya apunta a `localhost:3307/ventas` con usuario `erp` y contraseña `erp`, así que basta con:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+Si usas otro puerto o credenciales, sobrescribe con `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME` y `SPRING_DATASOURCE_PASSWORD`.
 
 ## Arranque
 
