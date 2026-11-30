@@ -26,7 +26,6 @@
 |---|---|---|---|
 | A0 | Estructura del repositorio y README | Docs | Alta |
 | A1 | Esqueleto Spring Boot y configuración | Backend | Alta |
-| A2 | Diagrama de clases de pedidos | Backend | Alta |
 | A3 | OpenAPI de pedidos | Docs | Alta |
 | A4 | Stubs de CRM, Inventario y RRHH | Integraciones | Alta |
 | A5 | Colección Postman inicial | Docs | Media |
@@ -59,11 +58,13 @@ Estas issues se dejan en **Backlog** y las detalla cada responsable:
 ## Orden de creación recomendado
 
 1. No crear las 7 épicas de golpe. Usa este documento como backlog de ideas.
-2. Crea solo la primera historia que vayas a empezar: `[A2] Diagrama de clases de pedidos`.
+2. Crea solo la primera historia que vayas a empezar: `[A3] OpenAPI de pedidos`.
 3. Añádela al GitHub Project, asígnale `Sprint 0`, `Component` y `Priority`, y muévela a `En curso` cuando empieces.
 4. Crea la siguiente historia cuando vayas a trabajarla o en el sprint planning.
 5. Crea una épica solo cuando tenga al menos 2–3 historias hijas reales; no hace falta crear épicas vacías.
 6. En el sprint planning, detalla solo lo que se vaya a hacer; la tarjeta pasa a `En curso` cuando se empieza.
+
+> **UML:** el profesor confirmó que no hacen falta diagramas (2026-11-30). Se omite el diagrama de clases y los demás UML. El PDF los pedía, pero se sigue la indicación del profesor.
 
 ## Cuerpo recomendado para una issue
 

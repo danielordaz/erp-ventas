@@ -3,7 +3,7 @@
 Documentación pendiente de completar durante la práctica:
 
 - [ ] `analisis.pdf`: estudio de ERP-CRM del mercado y comparativa (RA1).
-- [ ] `uml/`: diagrama de clases, casos de uso, secuencia y estados.
+- [ ] UML: no requerido por confirmación del profesor (2026-11-30).
 - [ ] `openapi.yaml`: contrato del módulo (se integra en `erp-integracion/contratos/`).
 - [ ] `postman.json`: colección exportada.
 - [ ] `manual-instalacion.pdf`: instalación local y con Docker (RA2).
@@ -12,6 +12,5 @@ Documentación pendiente de completar durante la práctica:
 
 ## Convenciones
 
-- Los diagramas se guardan con fuente editable (PlantUML o similar) y una imagen exportada.
 - Los documentos PDF se generan desde Markdown o el editor que use el grupo.
 - Toda captura debe mostrar datos reales del módulo, no maquetas.

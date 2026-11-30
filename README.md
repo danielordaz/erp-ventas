@@ -27,7 +27,7 @@ Repositorio del módulo **Ventas y facturación** del ERP «Meseta», desarrolla
 erp-ventas/
 ├─ ventas-service/        # Backend Spring Boot
 ├─ ventas-web/            # Frontend HTML/CSS/JS
-├─ docs/                  # Análisis, UML, OpenAPI, Postman y manuales
+├─ docs/                  # Análisis, OpenAPI, Postman y manuales
 ├─ docker-compose.yml     # Se completa en el Sprint 2
 ├─ .env.example
 └─ README.md
@@ -126,7 +126,7 @@ No se debe versionar el archivo `.env`. Solo se versiona `.env.example`.
 - `docs/README.md`: índice de documentación pendiente.
 - `docs/INTEGRACIONES.md`: estado de las integraciones y stubs (se crea en Fase 0.5).
 - `docs/openapi.yaml`: contrato del módulo (se crea en Fase 0.4).
-- `docs/uml/`: diagramas (se crean en Fase 0.4).
+- UML: no requerido por confirmación del profesor (2026-11-30).
 
 ## Uso de IA
 
