@@ -112,6 +112,6 @@ No se debe versionar el archivo `.env`. Solo se versiona `.env.example`.
 
 ## Enlaces
 
-- Organización GitHub: _pendiente_
+- Repositorio: https://github.com/danielordaz/erp-ventas
 - GitHub Project: _pendiente_
 - Repositorio común `erp-integracion`: _pendiente_
