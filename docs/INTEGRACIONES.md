@@ -155,11 +155,8 @@ client/
 - El `PedidoService` depende de la interfaz, no de la implementación.
 - En local se activa con `-Dspring-boot.run.profiles=stub`.
 - En Docker no se activa: se usan los clientes reales.
-- Estado actual (2026-12-02): interfaces, DTOs, stubs, excepciones y perfil `stub` implementados y testeados. Los `RestClient` reales quedan pendientes del contrato (A4b).
-- **No implementar los `RestClient` completos antes de tener el contrato del
-  proveedor.** Primero se dejan la interfaz, los DTOs y el stub; la
-  implementación real (URL, timeout y mapping) se hace en A4b, cuando el
-  proveedor publique su `openapi.yaml`.
+- Estado actual (2026-12-02): interfaces, DTOs, stubs, excepciones y perfil `stub` implementados y testeados. También existen `CrmRestClient`, `RrhhRestClient` e `InventarioRestClient` con timeout de 3 s y traducción de 404/409/503, pero usan el **contrato provisional** de este documento.
+- **A4b pendiente de revisión obligatoria:** comparar los `RestClient` y los DTOs con los `openapi.yaml` reales de CRM, RRHH e Inventario; ajustar nombres de campos, enums y errores; probar contra los servicios reales. No dar por cerrada la integración hasta completar A4b.
 - Cuando llegue el contrato real, se compara con esta propuesta y se ajusta el
   DTO/mapping del `RestClient`. Si el cambio es de contrato, pasa por el comité.
 

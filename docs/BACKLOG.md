@@ -45,6 +45,16 @@
 | A14 | Tests y Postman de pedidos | Docs | Media |
 | A15 | 503 controlado si falla un servicio | Integraciones | Alta |
 
+## Pendiente de contrato (Sprint 2)
+
+| Ref. | Título | Componente | Prioridad |
+|---|---|---|---|
+| A4b | Revisar `RestClient` contra contratos reales | Integraciones | Alta |
+
+> A4b no se cierra hasta comparar los DTOs y el mapping de los tres `RestClient`
+> con los `openapi.yaml` reales de CRM, RRHH e Inventario. Los clientes actuales
+> usan el contrato provisional de `docs/INTEGRACIONES.md`.
+
 ## Placeholders de B, C y D
 
 Estas issues se dejan en **Backlog** y las detalla cada responsable:
