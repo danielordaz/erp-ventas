@@ -59,9 +59,11 @@ ventas-db
    ├─ cantidad
    ├─ precio_unitario   ← copia histórica del producto
    ├─ descuento
-   ├─ iva               ← copia histórica del producto
-   └─ importe
+   └─ iva               ← copia histórica del producto
 ```
+
+El `importe` de la línea no se persiste: se calcula en la entidad con
+`getImporte()` a partir de cantidad, precio y descuento.
 
 `cliente_id`, `comercial_id` y `producto_id` son **identificadores**, no claves foráneas a otras bases de datos. Para validar o completar datos se llama a las APIs de CRM, RRHH e Inventario.
 
@@ -167,7 +169,7 @@ Proceso:
    - `iva = 21`
    - `cantidad = 5`
    - `descuento = 0`
-   - `importe = 749,95`
+   - `importe` calculado = 749,95
 
 No se guarda el nombre del cliente ni el de Lucía en `ventas-db`; solo sus IDs.
 

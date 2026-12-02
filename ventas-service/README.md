@@ -56,8 +56,15 @@ Los tests usan H2 en memoria con modo MySQL; no necesitan MySQL levantado.
 
 ## Perfil `stub`
 
-Se usará a partir de la Fase 0.5 para trabajar sin los servicios de CRM, Inventario y RRHH:
+Se usa para trabajar sin los servicios de CRM, Inventario y RRHH:
+
+```powershell
+$env:SPRING_PROFILES_ACTIVE="stub"
+.\mvnw.cmd spring-boot:run
+```
+
+En Bash:
 
 ```bash
-./mvnw spring-boot:run -Dspring-boot.run.profiles=stub
+SPRING_PROFILES_ACTIVE=stub ./mvnw spring-boot:run
 ```

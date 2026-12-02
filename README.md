@@ -79,6 +79,13 @@ cd ventas-service
 .\mvnw.cmd spring-boot:run
 ```
 
+Para arrancar con stubs:
+
+```powershell
+$env:SPRING_PROFILES_ACTIVE="stub"
+.\mvnw.cmd spring-boot:run
+```
+
 ## Docker del módulo completo
 
 > Se completará en el Sprint 2, cuando existan el Dockerfile del backend, el del frontend y `ventas-web`.
