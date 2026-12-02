@@ -51,15 +51,18 @@ ventas-db
 │  ├─ total_iva
 │  ├─ total
 │  └─ observaciones
-└─ linea_pedido_venta
-   ├─ id
-   ├─ pedido_id
-   ├─ producto_id       ← referencia a Inventario
-   ├─ descripcion       ← copia histórica del producto
-   ├─ cantidad
-   ├─ precio_unitario   ← copia histórica del producto
-   ├─ descuento
-   └─ iva               ← copia histórica del producto
+├─ linea_pedido_venta
+│  ├─ id
+│  ├─ pedido_id
+│  ├─ producto_id       ← referencia a Inventario
+│  ├─ descripcion       ← copia histórica del producto
+│  ├─ cantidad
+│  ├─ precio_unitario   ← copia histórica del producto
+│  ├─ descuento
+│  └─ iva               ← copia histórica del producto
+└─ contador_pedido
+   ├─ anio
+   └─ ultimo_numero     ← numeración PV-AAAA-NNNN sin huecos
 ```
 
 El `importe` de la línea no se persiste: se calcula en la entidad con
