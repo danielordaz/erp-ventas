@@ -23,6 +23,7 @@ import org.springframework.web.client.RestClientResponseException;
 @Profile("!stub")
 public class InventarioRestClient implements InventarioClient {
 
+    // TODO(A4b): revisar nombres de campos y mapping contra el openapi.yaml real de Inventario.
     private final RestClient restClient;
 
     public InventarioRestClient(RestClientFactory factory,

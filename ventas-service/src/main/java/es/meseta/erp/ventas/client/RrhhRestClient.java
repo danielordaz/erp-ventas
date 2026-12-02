@@ -23,6 +23,7 @@ import org.springframework.web.client.RestClientResponseException;
 @Profile("!stub")
 public class RrhhRestClient implements RrhhClient {
 
+    // TODO(A4b): revisar nombres de campos y mapping contra el openapi.yaml real de RRHH.
     private final RestClient restClient;
 
     public RrhhRestClient(RestClientFactory factory, @Value("${rrhh.service.url}") String baseUrl) {

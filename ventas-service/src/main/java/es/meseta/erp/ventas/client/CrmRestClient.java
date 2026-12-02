@@ -27,6 +27,7 @@ import org.springframework.web.client.RestClientResponseException;
 @Profile("!stub")
 public class CrmRestClient implements CrmClient {
 
+    // TODO(A4b): revisar nombres de campos y mapping contra el openapi.yaml real de CRM.
     private final RestClient restClient;
 
     public CrmRestClient(RestClientFactory factory, @Value("${crm.service.url}") String baseUrl) {
