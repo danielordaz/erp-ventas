@@ -155,6 +155,7 @@ client/
 - El `PedidoService` depende de la interfaz, no de la implementación.
 - En local se activa con `-Dspring-boot.run.profiles=stub`.
 - En Docker no se activa: se usan los clientes reales.
+- Estado actual (2026-12-02): interfaces, DTOs, stubs, excepciones y perfil `stub` implementados y testeados. Los `RestClient` reales quedan pendientes del contrato (A4b).
 - **No implementar los `RestClient` completos antes de tener el contrato del
   proveedor.** Primero se dejan la interfaz, los DTOs y el stub; la
   implementación real (URL, timeout y mapping) se hace en A4b, cuando el
